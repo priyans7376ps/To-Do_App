@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Flask / app artifacts
+instance/
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Build / dist
+build/
+dist/
+*.egg-info/
+
+# Editor/OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+
